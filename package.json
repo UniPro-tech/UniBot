@@ -46,7 +46,7 @@
   "license": "MIT",
   "dependencies": {
     "@breejs/later": "^4.2.0",
-    "@discordjs/opus": "^0.10.0",
+    "@discordjs/opus": "^0.11.0",
     "@discordjs/rest": "^2.6.3",
     "@discordjs/voice": "^0.19.2",
     "@hokify/agenda": "^6.3.0",
