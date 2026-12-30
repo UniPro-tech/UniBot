@@ -71,7 +71,7 @@
     "voicevox.js": "^0.8.1"
   },
   "devDependencies": {
-    "@types/node-cron": "^3.0.11",
+    "@types/node-cron": "^4.0.0",
     "@types/node": "^24.13.3",
     "prisma": "^6.19.3",
     "tsconfig-paths": "^4.2.0",
