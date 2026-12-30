@@ -10,7 +10,7 @@
         "@discordjs/rest": "^2.6.3",
         "@discordjs/voice": "^0.19.2",
         "@hokify/agenda": "^6.3.0",
-        "@nakanoaas/uuid58": "^1.2.1",
+        "@nakanoaas/uuid58": "^2.0.0",
         "@prisma/client": "^6.19.3",
         "@snazzah/davey": "^0.2.0",
         "@types/breejs__later": "^4.1.5",
@@ -128,7 +128,7 @@
 
     "@mongodb-js/saslprep": ["@mongodb-js/saslprep@1.3.0", "https://npm.flatt.tech/@mongodb-js/saslprep/-/saslprep-1.3.0.tgz", { "dependencies": { "sparse-bitfield": "^3.0.3" } }, "sha512-zlayKCsIjYb7/IdfqxorK5+xUMyi4vOKcFy10wKJYc63NSdKI8mNME+uJqfatkPmOSMMUiojrL58IePKBm3gvQ=="],
 
-    "@nakanoaas/uuid58": ["@nakanoaas/uuid58@1.2.1", "", {}, "sha512-IqufC+/+K9RuoP0iVX4YsP9MHrVD/AdQWjzDA6QpHi6Y6zfyjHBTkoKZkqCfzmPqTjBVyeyFcOKtOpk8bFvG/A=="],
+    "@nakanoaas/uuid58": ["@nakanoaas/uuid58@2.0.2", "", {}, "sha512-llydjM7Pk11fsE09pU69yYLFFORr/Ttj9s08ixqktUN4yzlazhqw+80HQHakbj281V/tywUZQ/vW0cuXpa9fFQ=="],
 
     "@napi-rs/wasm-runtime": ["@napi-rs/wasm-runtime@1.3.1", "", { "dependencies": { "@tybys/wasm-util": "^0.11.0" }, "peerDependencies": { "@emnapi/core": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1", "@emnapi/runtime": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1" } }, "sha512-HwDMQm8QfcE7bkg1ufyYB6N+cQ6weleHcU7WDwqviUmO5NLdxQCVd+TSXuLuor5moiGiH74mYsJUNhyI21wjzQ=="],
 
